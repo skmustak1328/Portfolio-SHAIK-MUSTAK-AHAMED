@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Mustak Ahamed</title>
+  <link rel="stylesheet" href="contact.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">Mustak Ahamed</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skill.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h1>Contact Me</h1>
+    <p>Feel free to reach out to me via the following details or send me a message directly.</p>
+
+    <div class="contact-info">
+      <div><i class="fa-solid fa-phone"></i> <span>+91 9014125267</span></div>
+      <div><i class="fa-solid fa-envelope"></i> <span>shaikmustakahamed13@gmail.com</span></div>
+      <div><i class="fa-solid fa-location-dot"></i> <span>Ponnur, India</span></div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formStatus" class="status"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Mustak Ahamed | Portfolio</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
